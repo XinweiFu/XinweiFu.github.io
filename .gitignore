@@ -3,3 +3,14 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+
+# Local files and credentials should never be published.
+.DS_Store
+.env
+.env.*
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
